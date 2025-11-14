@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #ffbcbc;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.formulario {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    width: 430px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+h1 {
+    text-align: center;
+    color: #e64a4a;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+label {
+    font-weight: bold;
+    color: #333;
+}
+
+fieldset {
+    border: 1px solid #ffb7b7;
+    padding: 10px;
+    border-radius: 10px;
+    background: #fdfdff;
+}
+
+legend {
+    font-weight: bold;
+    color: #e64a4a;
+}
+
+button {
+    background: #e64a4a;
+    color: #ffffff;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #c73a3a;
+}
